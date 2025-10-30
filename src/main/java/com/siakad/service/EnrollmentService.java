@@ -1,11 +1,11 @@
-package com.praktikum.whitebox.service;
+package com.siakad.service;
 
-import com.praktikum.whitebox.exception.*;
-import com.praktikum.whitebox.model.Course;
-import com.praktikum.whitebox.model.Enrollment;
-import com.praktikum.whitebox.model.Student;
-import com.praktikum.whitebox.repository.CourseRepository;
-import com.praktikum.whitebox.repository.StudentRepository;
+import com.siakad.exception.*;
+import com.siakad.model.Course;
+import com.siakad.model.Enrollment;
+import com.siakad.model.Student;
+import com.siakad.repository.CourseRepository;
+import com.siakad.repository.StudentRepository;
 
 import java.time.LocalDateTime;
 

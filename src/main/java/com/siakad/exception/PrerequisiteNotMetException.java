@@ -1,4 +1,4 @@
-package com.praktikum.whitebox.exception;
+package com.siakad.exception;
 
 /**
  * Exception yang dilempar ketika prasyarat mata kuliah tidak terpenuhi

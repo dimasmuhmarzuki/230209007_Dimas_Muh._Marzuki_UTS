@@ -1,4 +1,4 @@
-package com.praktikum.whitebox.model;
+package com.siakad.model;
 
 /**
  * Helper class untuk menyimpan data nilai mata kuliah

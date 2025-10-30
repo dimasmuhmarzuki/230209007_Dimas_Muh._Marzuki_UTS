@@ -1,6 +1,6 @@
-package com.praktikum.whitebox.repository;
+package com.siakad.repository;
 
-import com.praktikum.whitebox.model.Course;
+import com.siakad.model.Course;
 
 /**
  * Interface untuk akses data mata kuliah
@@ -11,22 +11,31 @@ public class CourseRepository {
 
     /**
      * Mencari mata kuliah berdasarkan course code
+     *
      * @param courseCode Kode mata kuliah
      * @return Course object atau null jika tidak ditemukan
      */
-    Course findByCourseCode(String courseCode);
+    public Course findByCourseCode(String courseCode) {
+        return null;
+    }
 
     /**
      * Update data mata kuliah
+     *
      * @param course Course object yang akan diupdate
      */
-    void update(Course course);
+    public void update(Course course) {
+
+    }
 
     /**
      * Mengecek apakah prasyarat mata kuliah sudah terpenuhi
-     * @param studentId ID mahasiswa
+     *
+     * @param studentId  ID mahasiswa
      * @param courseCode Kode mata kuliah
      * @return true jika prasyarat terpenuhi, false jika tidak
      */
-    boolean isPrerequisiteMet(String studentId, String courseCode);
+    public boolean isPrerequisiteMet(String studentId, String courseCode) {
+        return false;
+    }
 }

@@ -1,4 +1,4 @@
-package com.praktikum.whitebox.exception;
+package com.siakad.exception;
 
 /**
  * Exception yang dilempar ketika terjadi kesalahan dalam proses enrollment

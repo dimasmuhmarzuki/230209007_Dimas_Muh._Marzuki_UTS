@@ -1,4 +1,4 @@
-package com.praktikum.whitebox.service;
+package com.siakad.service;
 
 /**
  * Interface untuk service notifikasi

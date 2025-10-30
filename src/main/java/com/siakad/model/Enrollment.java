@@ -1,4 +1,4 @@
-package com.praktikum.whitebox.model;
+package com.siakad.model;
 
 import java.time.LocalDateTime;
 

@@ -1,8 +1,8 @@
-package com.praktikum.whitebox.repository;
+package com.siakad.repository;
 
 
-import com.praktikum.whitebox.model.Course;
-import com.praktikum.whitebox.model.Student;
+import com.siakad.model.Course;
+import com.siakad.model.Student;
 
 import java.util.List;
 
@@ -15,21 +15,30 @@ public class StudentRepository {
 
     /**
      * Mencari mahasiswa berdasarkan student ID
+     *
      * @param studentId ID mahasiswa
      * @return Student object atau null jika tidak ditemukan
      */
-    Student findById(String studentId);
+    public Student findById(String studentId) {
+        return null;
+    }
 
     /**
      * Update data mahasiswa
+     *
      * @param student Student object yang akan diupdate
      */
-    void update(Student student);
+    public void update(Student student) {
+
+    }
 
     /**
      * Mendapatkan daftar mata kuliah yang sudah diselesaikan mahasiswa
+     *
      * @param studentId ID mahasiswa
      * @return List of Course yang sudah diselesaikan
      */
-    List<Course> getCompletedCourses(String studentId);
+    List<Course> getCompletedCourses(String studentId) {
+        return null;
+    }
 }

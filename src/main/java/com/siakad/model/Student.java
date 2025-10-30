@@ -1,4 +1,4 @@
-package com.praktikum.whitebox.model;
+package com.siakad.model;
 
 public class Student {
     private String studentId;

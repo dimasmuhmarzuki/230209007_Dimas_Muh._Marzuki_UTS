@@ -1,4 +1,4 @@
-package com.praktikum.whitebox.model;
+package com.siakad.model;
 
 import java.util.ArrayList;
 import java.util.List;

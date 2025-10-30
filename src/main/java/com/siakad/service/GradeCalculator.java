@@ -1,6 +1,6 @@
-package com.praktikum.whitebox.service;
+package com.siakad.service;
 
-import com.praktikum.whitebox.model.CourseGrade;
+import com.siakad.model.CourseGrade;
 import java.util.List;
 
 /**
